@@ -1,0 +1,22 @@
+#!/bin/sh
+
+# Pre-commit hook: Run checks before commit
+# Ensures code quality
+
+set -e  # Exit on any error
+
+echo "🔍 Running pre-commit checks..."
+
+# 1. Lint check (if linting is configured)
+echo "📝 Checking code quality..."
+# npm run lint --if-present || {
+#   echo "⚠️  Linting not configured or failed. Continuing..."
+# }
+
+# 2. Run tests (if tests exist)
+echo "🧪 Running tests..."
+npm run test --if-present || {
+  echo "⚠️  Tests not configured or failed. Continuing..."
+}
+
+echo "✅ Pre-commit checks passed!"

@@ -1,0 +1,36 @@
+{
+  "name": "a2a-protocol-course",
+  "version": "1.0.0",
+  "description": "A2A Protocol Training Course - Node.js Implementation",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "setup": "node setup.js",
+    "prepare": "husky install"
+  },
+  "keywords": [
+    "a2a",
+    "agent-to-agent",
+    "protocol",
+    "training"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "form-data": "^4.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^18.6.1",
+    "@commitlint/config-conventional": "^18.6.3",
+    "@types/node": "^20.10.0",
+    "husky": "^8.0.3",
+    "nodemon": "^3.0.2"
+  }
+}
